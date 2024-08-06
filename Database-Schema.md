@@ -1,1 +1,2 @@
-![db-schema](https://github.com/samcovert/capstone/assets/128739061/0da7b3c4-8c98-4dde-91da-04d02c7fc74c)
+![db-schema](https://github.com/user-attachments/assets/58bbbc16-7f92-46f2-8a10-7338a6495efc)
+
